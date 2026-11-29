@@ -1,0 +1,9 @@
+{
+  "seed": 20261203,
+  "python": "3.12.3",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "scope": "one ordered contrast per instance; pilot stress tests, not full ranking; split limit explicitly reported; n>=15 omits dense cases",
+  "reference": "MILP only for n<=8"
+}

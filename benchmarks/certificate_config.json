@@ -1,0 +1,35 @@
+{
+  "seed": 20261130,
+  "worlds_per_family": 64,
+  "bootstrap": 1000,
+  "policies": [
+    "random",
+    "singleton_first",
+    "width",
+    "certificate"
+  ],
+  "layouts": {
+    "veto": [
+      0,
+      6,
+      22,
+      11,
+      15
+    ],
+    "nonveto": [
+      0,
+      6,
+      21,
+      11,
+      29
+    ]
+  },
+  "checks": {
+    "batch_scalar_consistency": true,
+    "complete_game_identity": true,
+    "first_choice_hidden_truth_invariance": true
+  },
+  "elapsed_seconds": 43.86739450041205,
+  "evidence": "simulated noiseless exact score revelation; hypothetical outcome weights are heuristic",
+  "note": "Budget counts distinct newly revealed supports. Tied truth games excluded from time-to-certificate means."
+}

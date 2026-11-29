@@ -1,0 +1,16 @@
+{
+  "seed": 20261201,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "milp_instances": 24,
+  "milp_pairs": 304,
+  "independent_grid_pairs": 288,
+  "max_abs_milp_difference": 1.7944534747016405e-12,
+  "max_certified_gap": 0.0,
+  "initially_open": 31,
+  "pairs_requiring_splits": 31,
+  "maximum_splits": 76,
+  "median_reduced_seconds": 0.00013226399994437088,
+  "median_milp_seconds": 0.003005231999964053,
+  "constructed_margin": -0.1
+}

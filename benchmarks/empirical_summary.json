@@ -1,0 +1,86 @@
+{
+  "source": "NIMS DOI10.48505/nims.4909",
+  "source_rows": 1113,
+  "duplicate_rows_removed_within_source": 0,
+  "primary": {
+    "records": 140,
+    "supports": 14,
+    "possible_supports": 32,
+    "rank": 6,
+    "rank_columns": 6,
+    "empty_support_observed": true,
+    "v_empty": 0.3002038524727992,
+    "v_full": 0.37759071837825164,
+    "veto_incidence": [],
+    "equivalent_incidence_pairs": [],
+    "direct_contrasts": {
+      "H": 4,
+      "Co": 4,
+      "Mn": 3,
+      "C": 5,
+      "Ce": 6
+    },
+    "shapley": {
+      "H": 0.023299954035743586,
+      "Co": 0.03769362749912686,
+      "Mn": 0.0005548480352845057,
+      "C": 0.005134926232335498,
+      "Ce": 0.010703510102962074
+    },
+    "source_dois": 55,
+    "source_groups": 53
+  },
+  "HC_subportfolio": {
+    "records": 71,
+    "supports": 4,
+    "possible_supports": 4,
+    "rank": 3,
+    "rank_columns": 3,
+    "empty_support_observed": true,
+    "v_empty": 0.3002038524727992,
+    "v_full": 0.3714835124201342,
+    "veto_incidence": [],
+    "equivalent_incidence_pairs": [],
+    "direct_contrasts": {
+      "H": 2,
+      "C": 2
+    },
+    "shapley": {
+      "H": 0.05612073417898489,
+      "C": 0.015158925768350179
+    },
+    "source_dois": 34,
+    "source_groups": 32
+  },
+  "models": [
+    {
+      "representation": "binary",
+      "records": 140,
+      "source_groups": 53,
+      "mae_K": 19.349011367690895,
+      "rmse_K": 26.63728817176937,
+      "r2": 0.6435881773469883
+    },
+    {
+      "representation": "amounts",
+      "records": 140,
+      "source_groups": 53,
+      "mae_K": 12.325191650177935,
+      "rmse_K": 18.011134217590183,
+      "r2": 0.837050058575869
+    }
+  ],
+  "tests": {
+    "analytic_two_player": true,
+    "nonzero_empty_baseline": true,
+    "constant_shift_invariance": true,
+    "exhaustive_three_player_grid": true
+  },
+  "raw_source_sha256": "dc5645ced193606e85be12feb04c1bea4d04edb9101ca01176f3b67d09e4e56b",
+  "explicit_deuterium_ids": [
+    560,
+    561
+  ],
+  "new_data_status": "Independent secondary-data reanalysis; no new materials experiments and no claim of causal dopant identification.",
+  "selection": "Revision-stage analysis; fixed 2T entropy, reported transition field 0--0.1T, La-Fe-Si host, allowed H/Co/Mn/C/Ce, no explicit D, no adjacent-row imputation of physical quantities."
+}

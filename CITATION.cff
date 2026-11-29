@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite the author, repository and exact commit used."
+type: software
+title: "Robust Certification of Shapley Rankings in Incomplete Cooperative Games under Measurement Constraints"
+authors:
+  - family-names: "Şarlar"
+    given-names: "Kağan"
+    affiliation: "Karamanoğlu Mehmetbey University"
+    orcid: "https://orcid.org/0000-0002-8871-2357"
+repository-code: "https://github.com/kaansarlar/Robust-Certification-of-Shapley-Rankings-in-Incomplete-Cooperative-Games"
+license: MIT

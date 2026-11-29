@@ -1,0 +1,22 @@
+{
+  "seed": 20261130,
+  "replicates": 2,
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "tolerance": 2e-7,
+  "legacy_checks": {
+    "analytic_two_player": true,
+    "nonzero_empty_baseline": true,
+    "constant_shift_invariance": true,
+    "exhaustive_three_player_grid": true
+  },
+  "instances": 24,
+  "pairs": 304,
+  "closed": 274,
+  "positive_certificates": 33,
+  "negative_witnesses": 271,
+  "undecided": 0,
+  "max_gap": 0.12175703458693347,
+  "median_screen_seconds": 0.0000803609999593391,
+  "median_milp_seconds": 0.002916946500022277
+}

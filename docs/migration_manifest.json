@@ -1,0 +1,181 @@
+{
+  "source_commit": "04696c164bdfa1ff7bb99f139c2ea54b5d779ddf",
+  "source_repository": "https://github.com/kaansarlar/Auditing-Shapley-rankings-under-incomplete-measurement-coverage-Decision-support-for-magnetocaloric",
+  "files": [
+    {
+      "source_path": "anor_revision/pairwise.py",
+      "path": "src/pairwise.py",
+      "source_sha256": "03390406fc58ce306de5287f29154b4fa036f3df6689c5c4f502751c9fc2c970",
+      "target_sha256": "03390406fc58ce306de5287f29154b4fa036f3df6689c5c4f502751c9fc2c970",
+      "path_adapted": false
+    },
+    {
+      "source_path": "anor_revision/reduced_margin.py",
+      "path": "src/reduced_margin.py",
+      "source_sha256": "a4dcdb721799b764b1250db2a6d00590b1cecfe766bdf1cd2c0cdfeb75f76dbc",
+      "target_sha256": "a4dcdb721799b764b1250db2a6d00590b1cecfe766bdf1cd2c0cdfeb75f76dbc",
+      "path_adapted": false
+    },
+    {
+      "source_path": "revision_20261031/revision_code/completion.py",
+      "path": "src/completion.py",
+      "source_sha256": "b9a7690f6d79c9ca8b7c112212de781d561736b471db8d968c7c7d38b29e8b87",
+      "target_sha256": "b9a7690f6d79c9ca8b7c112212de781d561736b471db8d968c7c7d38b29e8b87",
+      "path_adapted": false
+    },
+    {
+      "source_path": "revision_20261031/revision_code/audit_tools.py",
+      "path": "src/audit_tools.py",
+      "source_sha256": "fee2d39294c400772285f977a3d5a8b118bd9fe7ea241a2cdda4a993e115b1cb",
+      "target_sha256": "fee2d39294c400772285f977a3d5a8b118bd9fe7ea241a2cdda4a993e115b1cb",
+      "path_adapted": false
+    },
+    {
+      "source_path": "revision_20261031/revision_code/run_magnetic.py",
+      "path": "src/run_magnetic.py",
+      "source_sha256": "a5322d8f395f2e12a914087bee9acfcbb531ee8de104d240558d085b4001111f",
+      "target_sha256": "844b5413b8c81a6173ca0c1951f1ae2685c750aab26bdb6038c2553919afc2ae",
+      "path_adapted": true
+    },
+    {
+      "source_path": "revision_20261031/revision_code/run_acquisition.py",
+      "path": "src/run_acquisition.py",
+      "source_sha256": "1d6f714123f90ecf10dfa751f7ed9208cbc0bbd7c4f15c9ac003dde96ef04a16",
+      "target_sha256": "1d6f714123f90ecf10dfa751f7ed9208cbc0bbd7c4f15c9ac003dde96ef04a16",
+      "path_adapted": false
+    },
+    {
+      "source_path": "revision_20261108/run_dense_scaling.py",
+      "path": "src/run_dense_scaling.py",
+      "source_sha256": "f076452bd8d2acca9dc66a31097d3ce9cfc2a69ff828a34f233c1d97b95bc1bf",
+      "target_sha256": "0895c4195bd6b8cef453cab73e35f9d25c1b75f7cb58b2bf58c883404f08cbfd",
+      "path_adapted": true
+    },
+    {
+      "source_path": "revision_20261108/run_nims_threshold.py",
+      "path": "src/run_nims_threshold.py",
+      "source_sha256": "08dc4926c219c37aab310c25b67703c3b2701efca92f0997b42799ee77c6c1cb",
+      "target_sha256": "943d6f75598dff9ea8e435010abab086159c5038ee4c3e5dce6ab0d544730773",
+      "path_adapted": true
+    },
+    {
+      "source_path": "revision_20261108/run_scaling.py",
+      "path": "src/run_scaling.py",
+      "source_sha256": "8d19fb69bf8b27263e0be50965cc099ea722458620f71e997fd0449a1e4842be",
+      "target_sha256": "5ac75162adeec9d7b80f48faa2df81f3fd6fdba10fa84310302bb5f0c24432fe",
+      "path_adapted": true
+    },
+    {
+      "source_path": "revision_20261108/run_policy_comparison.py",
+      "path": "src/run_policy_comparison.py",
+      "source_sha256": "dc62269335c524e4bc3b2314b175ef29fc7c69e3aae1bd812c1b6e3d963e57c3",
+      "target_sha256": "48c2fe17170dcf08cf19240e39918b428e4dfa3febb17b37fd09b5d408b6943a",
+      "path_adapted": true
+    },
+    {
+      "source_path": "revision_20261108/run_policy_diagnostics.py",
+      "path": "src/run_policy_diagnostics.py",
+      "source_sha256": "909ae524aff027bce49f48536bda50c98364e63a2b64fad1e62dbc85979b1430",
+      "target_sha256": "56f4a0da9a1cf6e411763cf7352eedd4d93db9c18082437c611dedc6540c04c2",
+      "path_adapted": true
+    },
+    {
+      "source_path": "revision_20261108/plot_completion.py",
+      "path": "src/plot_completion.py",
+      "source_sha256": "610a4fb040536c7d562f7096ae69df94052d1efa331a16e354046d8725f317f0",
+      "target_sha256": "5a37dc2f2637cc6a885abb2a7ec3db25e443073e825572cf91028e06a389e25d",
+      "path_adapted": true
+    },
+    {
+      "source_path": "anor_revision/benchmark_margins.py",
+      "path": "src/benchmark_margins.py",
+      "source_sha256": "dd69d30f06b96bc90e8d8858d167368d40fd16c34d2a84092f6490bdb2c492cc",
+      "target_sha256": "0974c6f9a203518cac9e6284010225d179f060ccf9c3393b7ed80155c7e8c71e",
+      "path_adapted": true
+    },
+    {
+      "source_path": "anor_revision/test_pairwise.py",
+      "path": "tests/test_pairwise.py",
+      "source_sha256": "b3a3f7c40fa2e53c613867ec73f1582d7f238e08c15307e5b9f77ba4c226c922",
+      "target_sha256": "b4d16296ab2b14f3dac3ec2d086cc7660f9e41c3a6cb52d9593e76bf5e24308e",
+      "path_adapted": true
+    },
+    {
+      "source_path": "anor_revision/test_reduced_margin.py",
+      "path": "tests/test_reduced_margin.py",
+      "source_sha256": "f25ce110acbe041f5d570b8d43a6d6a575e64371f9c2788f7d232d8db632ce30",
+      "target_sha256": "d1b5499d8358d3b77143968d9d08b420393938dc30ee4f2d3729987a92f81f62",
+      "path_adapted": true
+    },
+    {
+      "source_path": "anor_revision/pilot_margin_summary.json",
+      "path": "benchmarks/pilot_margin_summary.json",
+      "source_sha256": "829a9f407189f344ac3e667636881a304c13025208d93ed4a32074f0034f9329",
+      "target_sha256": "829a9f407189f344ac3e667636881a304c13025208d93ed4a32074f0034f9329",
+      "path_adapted": false
+    },
+    {
+      "source_path": "anor_revision/reduced_validation.json",
+      "path": "benchmarks/reduced_validation.json",
+      "source_sha256": "cf04e226f5106cfbd35dc97fa60f1de977ae2d228f43b72a99b70729af533296",
+      "target_sha256": "cf04e226f5106cfbd35dc97fa60f1de977ae2d228f43b72a99b70729af533296",
+      "path_adapted": false
+    },
+    {
+      "source_path": "anor_revision/README.md",
+      "path": "docs/pairwise_screening.md",
+      "source_sha256": "e7ce3d262e4449791bbb182cfd64a7d38aa3d8bb1671912516c1ff1e33dca50a",
+      "target_sha256": "70d7b8e3127ef9ece8c279f60cbd567bc9ec399a9f640d13e4da0762d6d93699",
+      "path_adapted": true
+    },
+    {
+      "source_path": "anor_revision/PILOT_VALIDATION.md",
+      "path": "docs/pilot_validation.md",
+      "source_sha256": "788468315c122500fe3be72ded82b51a42392b9ba04c1e2cad4132c848a42dff",
+      "target_sha256": "0fefe092c281bbeefdcfc2db14ae407a18edc879b142f6b60250fce26b31d159",
+      "path_adapted": true
+    },
+    {
+      "source_path": "anor_revision/REDUCED_OPTIMIZATION.md",
+      "path": "docs/reduced_optimization.md",
+      "source_sha256": "b9b9094f6e0eb57166f62dd426a2dd0ced9f0b2c446eaceb54c3574d9631a271",
+      "target_sha256": "f5cdb379e720cc533b07772b00bd6a01e5cf5cb82c9952b7dfee38c7db0d300b",
+      "path_adapted": true
+    },
+    {
+      "source_path": "revision_20261031/magnetic_data/hea_empirical_strategy_portfolio.csv",
+      "path": "data/hea_empirical_strategy_portfolio.csv",
+      "source_sha256": "c4e7b12db121c51b3533ab6556ef62ffc7ef43f07e6856a7453dc8e7e7afb0c6",
+      "target_sha256": "c4e7b12db121c51b3533ab6556ef62ffc7ef43f07e6856a7453dc8e7e7afb0c6",
+      "path_adapted": false
+    },
+    {
+      "source_path": "revision_20261031/magnetic_data/nims_lafesi_source_1113.csv",
+      "path": "data/nims_lafesi_source_1113.csv",
+      "source_sha256": "dc5645ced193606e85be12feb04c1bea4d04edb9101ca01176f3b67d09e4e56b",
+      "target_sha256": "dc5645ced193606e85be12feb04c1bea4d04edb9101ca01176f3b67d09e4e56b",
+      "path_adapted": false
+    },
+    {
+      "source_path": "revision_20261031/SOURCE_PROVENANCE.md",
+      "path": "docs/data_provenance.md",
+      "source_sha256": "c651c59bfbb2c9e5a08a19c3bebfa30e4c4bc2cead3927399ca5b45ee9c4ef00",
+      "target_sha256": "ee7d0d44b2759ccff046a58fe4ce5f1ccc7d28c4ac3771d6521b1a0b26942a96",
+      "path_adapted": true
+    },
+    {
+      "source_path": "LICENSE",
+      "path": "LICENSE",
+      "source_sha256": "4ee3df62fa51c59be30e4c25bccddd6e07212afaeaa2f3b983d5f83837b49e36",
+      "target_sha256": "4ee3df62fa51c59be30e4c25bccddd6e07212afaeaa2f3b983d5f83837b49e36",
+      "path_adapted": false
+    },
+    {
+      "source_path": "requirements.txt",
+      "path": "requirements.txt",
+      "source_sha256": "143e04f1b808b7980b043c119316dc1810e8d16083af9f399402bd535484d4c7",
+      "target_sha256": "143e04f1b808b7980b043c119316dc1810e8d16083af9f399402bd535484d4c7",
+      "path_adapted": false
+    }
+  ]
+}

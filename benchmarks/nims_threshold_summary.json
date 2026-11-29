@@ -1,0 +1,9 @@
+{
+  "Co_singleton_score": 0.37759071837825164,
+  "uniform_missing_cap_certificate": "necessary unique Co leader iff U < Co singleton score",
+  "binding_competitor": "Mn",
+  "unknown_Mn_singleton_mask": 4,
+  "single_support_revelation_sufficient": false,
+  "single_support_obstruction": "one unrevealed support at 1, other unrevealed scores zero; verified at every max-envelope breakpoint",
+  "evidence_status": "hypothetical extra score upper bounds/revelations; no new alloy measurements"
+}

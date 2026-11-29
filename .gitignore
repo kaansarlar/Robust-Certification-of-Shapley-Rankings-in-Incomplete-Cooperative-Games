@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+results/
+magnetic_results/
+magnetic_figures/
+.pytest_cache/

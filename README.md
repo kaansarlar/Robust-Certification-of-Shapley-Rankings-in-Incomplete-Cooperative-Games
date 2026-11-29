@@ -25,6 +25,7 @@ python src/run_magnetic.py
 python src/run_nims_threshold.py
 python src/run_application_certificates.py
 python src/plot_completion.py
+python src/plot_certificate_savings.py
 ```
 
 The exact-revelation experiment uses four synthetic utility families, 64 worlds per family, two initial layouts and four policies. Its paired outcomes and configurations are archived under `benchmarks/`. The scaling experiment checks **one ordered pair per instance** through 20 players, with an explicit split cap and unresolved intervals retained; it does not establish tractability of complete rank audits at that size. The two reference-MILP validation sets use separate seeds. The application audit requires the generated NIMS files from `run_magnetic.py`.

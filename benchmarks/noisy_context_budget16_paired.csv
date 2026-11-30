@@ -1,0 +1,13 @@
+family,layout,budget,arm,reference,difference,ci_low,ci_high
+scalar,veto,16,expand,repeat,0.2615,0.234,0.2890124999999999
+scalar,veto,16,gp_ucb,repeat,0.248,0.2224875,0.273
+scalar,veto,16,gp_ucb,expand,-0.0135,-0.0445,0.0155124999999999
+scalar,nonveto,16,expand,repeat,0.0975,0.0679875,0.1255
+scalar,nonveto,16,gp_ucb,repeat,0.15,0.1224875,0.1775
+scalar,nonveto,16,gp_ucb,expand,0.0525,0.0245,0.0820124999999999
+two_objective,veto,16,expand,repeat,0.3685,0.343,0.396
+two_objective,veto,16,gp_ucb,repeat,0.422,0.3959875,0.4495125
+two_objective,veto,16,gp_ucb,expand,0.0535,0.0255,0.082
+two_objective,nonveto,16,expand,repeat,0.1895,0.162,0.218
+two_objective,nonveto,16,gp_ucb,repeat,0.2625,0.235,0.2890124999999999
+two_objective,nonveto,16,gp_ucb,expand,0.073,0.044,0.1020124999999999
